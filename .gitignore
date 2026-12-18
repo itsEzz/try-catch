@@ -12,3 +12,4 @@ npm-debug.log*
 
 # TypeScript compilation
 *.tsbuildinfo
+.vitest/
